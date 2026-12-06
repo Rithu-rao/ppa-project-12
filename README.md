@@ -5,7 +5,7 @@ III Semester R&AI, School of ECE, REVA University
 ## Team
 | Name | SRN | GitHub username |
 |------|-----|-----------------|
-| Atif Abdullah | R25EV023 | mohatifshaik-stack|
+|Mohammed Atif Abdulla Shaik | R25EV023 | mohatifshaik-stack|
 | Puligandala Sai bharadwaj | R25EV036 | their username |
 | Kanishka Naidu | R25EV013 | kaninaidu26-boop |
 | Rithushree R... | R25EV038 | Rithu-rao |
